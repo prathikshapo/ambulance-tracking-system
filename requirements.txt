@@ -1,0 +1,6 @@
+pyspark==4.2.1
+streamlit
+pandas
+matplotlib
+plotly
+folium
